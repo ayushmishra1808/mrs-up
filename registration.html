@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Form</title>
+  <meta name="description" content="Mrs. Uttar Pradesh – Beauty Pageant for married women. Organized by Madhukamal Motion Pictures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+
+
+<section id="register-section">
+  <div class="container text-center">
+    <span class="section-label">Join Us</span>
+    <h2 class="section-title" style="color:var(--white);">Register <span>Now</span></h2>
+    <hr class="divider" />
+    <p class="section-sub">Take the first step towards your crown. Fill in your details below and we will get in touch with you.</p>
+
+    <div class="reg-wrapper">
+      <div class="reg-header">
+        <h3>Mrs. Uttar Pradesh — Registration Form</h3>
+        <p>All fields marked with <span style="color:var(--gold);">*</span> are required</p>
+        <span class="reg-fee-badge">✦ Registration Fee: INR 1,000</span>
+      </div>
+      <div class="reg-body" id="reg-form-body">
+        <form id="regForm" novalidate>
+          <!-- Personal Details -->
+          <div class="reg-section-title">Personal Details</div>
+          <div class="reg-row">
+            <div class="reg-group">
+              <label class="reg-label">Full Name <span class="req">*</span></label>
+              <input type="text" class="reg-input" id="reg-name" placeholder="As per Aadhaar / Passport" required />
+              <div class="field-error" id="err-name">Please enter your full name.</div>
+            </div>
+            <div class="reg-group">
+              <label class="reg-label">Date of Birth <span class="req">*</span></label>
+              <input type="date" class="reg-input" id="reg-dob" required />
+              <div class="field-error" id="err-dob">Please enter your date of birth.</div>
+            </div>
+          </div>
+          <div class="reg-row">
+            <div class="reg-group">
+              <label class="reg-label">Mobile Number <span class="req">*</span></label>
+              <input type="tel" class="reg-input" id="reg-phone" placeholder="+91 XXXXX XXXXX" required />
+              <div class="field-error" id="err-phone">Please enter a valid 10-digit mobile number.</div>
+            </div>
+            <div class="reg-group">
+              <label class="reg-label">Email Address <span class="req">*</span></label>
+              <input type="email" class="reg-input" id="reg-email" placeholder="you@example.com" required />
+              <div class="field-error" id="err-email">Please enter a valid email address.</div>
+            </div>
+          </div>
+          <div class="reg-group">
+            <label class="reg-label">Full Address <span class="req">*</span></label>
+            <input type="text" class="reg-input" id="reg-address" placeholder="House No., Street, City, District" required />
+            <div class="field-error" id="err-address">Please enter your address.</div>
+          </div>
+
+          <!-- Marital Status -->
+          <div class="reg-section-title" style="margin-top:1.8rem;">Marital Status <span style="color:var(--gold);">*</span></div>
+          <div class="reg-group">
+            <div class="marital-options" id="marital-options">
+              <div class="marital-btn" data-val="Married">Married</div>
+              <div class="marital-btn" data-val="Separated">Separated</div>
+              <div class="marital-btn" data-val="Single Parent">Single Parent</div>
+              <div class="marital-btn" data-val="Divorced">Divorced</div>
+              <div class="marital-btn" data-val="Widow">Widow</div>
+            </div>
+            <input type="hidden" id="reg-marital" />
+            <div class="field-error" id="err-marital">Please select your marital status.</div>
+          </div>
+
+          <!-- Physical Attributes -->
+          <div class="reg-section-title" style="margin-top:1.8rem;">Physical Attributes</div>
+          <div class="reg-row">
+            <div class="reg-group">
+              <label class="reg-label">Height <span class="req">*</span></label>
+              <select class="reg-input" id="reg-height" required>
+                <option value="">— Select Height —</option>
+                <option>5'0 ft</option><option>5'1 ft</option><option>5'2 ft</option>
+                <option>5'3 ft</option><option>5'4 ft</option><option>5'5 ft</option>
+                <option>5'6 ft</option><option>5'7 ft</option><option>5'8 ft</option>
+                <option>5'9 ft</option><option>5'10 ft</option><option>5'11 ft</option>
+              </select>
+              <div class="field-error" id="err-height">Please select your height.</div>
+            </div>
+            <div class="reg-group">
+              <label class="reg-label">Weight (in kg) <span class="req">*</span></label>
+              <input type="number" class="reg-input" id="reg-weight" placeholder="e.g. 60" min="30" max="200" required />
+              <div class="field-error" id="err-weight">Please enter your weight.</div>
+            </div>
+          </div>
+
+          <!-- Audition -->
+          <div class="reg-section-title" style="margin-top:1.8rem;">Audition Preference</div>
+          <div class="reg-group">
+            <label class="reg-label">Preferred Audition Location <span class="req">*</span></label>
+            <select class="reg-input" id="reg-city" required>
+              <option value="">— Select Location —</option>
+              <option>Online Mode</option>
+              <option>Lucknow</option><option>Kanpur</option><option>Agra</option>
+              <option>Meerut</option><option>Ghaziabad</option><option>Noida</option>
+              <option>Delhi</option><option>Varanasi</option><option>Prayagraj</option>
+              <option>Gorakhpur</option>
+            </select>
+            <div class="field-error" id="err-city">Please select an audition location.</div>
+          </div>
+
+          <!-- Photo Upload -->
+          <div class="reg-section-title" style="margin-top:1.8rem;">Photo Upload</div>
+          <div class="reg-row">
+            <div class="reg-group">
+              <span class="upload-label">Close-up Photo <span style="color:var(--gold);">*</span></span>
+              <div class="upload-zone" id="zone1">
+                <input type="file" accept="image/*" id="reg-photo1" />
+                <div class="upload-icon">📷</div>
+                <div class="upload-text" id="photo1-text">Click to upload close-up</div>
+              </div>
+              <div class="field-error" id="err-photo1">Please upload a close-up photo.</div>
+            </div>
+            <div class="reg-group">
+              <span class="upload-label">Full-Length Photo <span style="color:var(--gold);">*</span></span>
+              <div class="upload-zone" id="zone2">
+                <input type="file" accept="image/*" id="reg-photo2" />
+                <div class="upload-icon">🧍</div>
+                <div class="upload-text" id="photo2-text">Click to upload full-length</div>
+              </div>
+              <div class="field-error" id="err-photo2">Please upload a full-length photo.</div>
+            </div>
+          </div>
+
+          <div class="reg-disclaimer">
+            <strong>Disclaimer:</strong> The participant must have been born in UP, or have parents from UP, or have been residing in UP for at least 1 year. Age 22–50 years, height 5'0 ft and above. By submitting, you confirm that all details are correct and consent to the use of your photographs for promotional purposes.
+          </div>
+
+          <button type="submit" class="btn-submit-reg">✦ Submit Registration</button>
+        </form>
+        <div id="reg-success">
+          <div class="success-icon">👑</div>
+          <div class="success-title">Registration Received!</div>
+          <p class="success-sub">Thank you for registering for Mrs. Uttar Pradesh. Our team will review your application and contact you shortly on the provided mobile number and email address.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+    
+    /* ----- Marital status buttons ----- */
+  document.querySelectorAll('.marital-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.marital-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      document.getElementById('reg-marital').value = btn.dataset.val;
+    });
+  });
+
+  /* ----- Photo upload labels ----- */
+  document.getElementById('reg-photo1').addEventListener('change', function() {
+    if (this.files[0]) document.getElementById('photo1-text').textContent = '✔ ' + this.files[0].name;
+  });
+  document.getElementById('reg-photo2').addEventListener('change', function() {
+    if (this.files[0]) document.getElementById('photo2-text').textContent = '✔ ' + this.files[0].name;
+  });
+
+  /* ----- Registration form validation ----- */
+  function showErr(id, show) {
+    const el = document.getElementById(id);
+    if (el) el.style.display = show ? 'block' : 'none';
+  }
+  function markField(id, err) {
+    const el = document.getElementById(id);
+    if (el) el.classList.toggle('error', err);
+  }
+
+  document.getElementById('regForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    let valid = true;
+
+    const name = document.getElementById('reg-name').value.trim();
+    markField('reg-name', !name); showErr('err-name', !name);
+    if (!name) valid = false;
+
+    const dob = document.getElementById('reg-dob').value;
+    markField('reg-dob', !dob); showErr('err-dob', !dob);
+    if (!dob) valid = false;
+
+    const phone = document.getElementById('reg-phone').value.trim().replace(/\D/g, '');
+    const phoneBad = phone.length < 10;
+    markField('reg-phone', phoneBad); showErr('err-phone', phoneBad);
+    if (phoneBad) valid = false;
+
+    const email = document.getElementById('reg-email').value.trim();
+    const emailBad = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    markField('reg-email', emailBad); showErr('err-email', emailBad);
+    if (emailBad) valid = false;
+
+    const address = document.getElementById('reg-address').value.trim();
+    markField('reg-address', !address); showErr('err-address', !address);
+    if (!address) valid = false;
+
+    const marital = document.getElementById('reg-marital').value;
+    showErr('err-marital', !marital);
+    if (!marital) valid = false;
+
+    const height = document.getElementById('reg-height').value;
+    markField('reg-height', !height); showErr('err-height', !height);
+    if (!height) valid = false;
+
+    const weight = document.getElementById('reg-weight').value;
+    markField('reg-weight', !weight); showErr('err-weight', !weight);
+    if (!weight) valid = false;
+
+    const city = document.getElementById('reg-city').value;
+    markField('reg-city', !city); showErr('err-city', !city);
+    if (!city) valid = false;
+
+    const photo1 = document.getElementById('reg-photo1').files.length;
+    showErr('err-photo1', !photo1);
+    if (!photo1) valid = false;
+
+    const photo2 = document.getElementById('reg-photo2').files.length;
+    showErr('err-photo2', !photo2);
+    if (!photo2) valid = false;
+
+    if (valid) {
+      document.getElementById('regForm').style.display = 'none';
+      document.getElementById('reg-success').style.display = 'block';
+      document.getElementById('register-section').scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+</script>
