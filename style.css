@@ -195,9 +195,10 @@
     ============================================================ */
     #home {
       position: relative;
-      min-height: 100vh;
+      min-height: 120vh;
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       justify-content: center;
       text-align: center;
       overflow: hidden;
@@ -839,6 +840,7 @@
     .faq-item.open .faq-answer {
       max-height: 300px;
       padding: 0 1.5rem 1.3rem;
+      text-align: left;
     }
 
     /* ============================================================
@@ -1271,8 +1273,8 @@
       .gallery-grid .g-item:nth-child(5) { grid-column: span 1; }
       .reg-row { grid-template-columns: 1fr; }
       .form-row { grid-template-columns: 1fr; }
-      .hero-stats { position: relative; }
-      #home { min-height: calc(100vh - 80px); }
+      /* .hero-stats { position: relative; } */
+      #home { min-height: calc(130vh - 80px); }
       .timeline-line::before { left: 20px; }
       .tl-item, .tl-item:nth-child(odd) { flex-direction: column; padding-left: 3rem; }
       .tl-dot { left: 20px; }
