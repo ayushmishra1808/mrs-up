@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
@@ -21,7 +22,6 @@
       <img src="https://madhukamalmotionpictures.com/assets/images/logo/mrs_logo.png" alt="Mrs. Uttar Pradesh Logo" />
     </a>
     <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#timeline">Timeline</a></li>
       <li><a href="#team">Team</a></li>
@@ -29,14 +29,13 @@
       <li><a href="#judges">Judges</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a href="#register-section" class="btn-register-nav">Register Now</a></li>
+      <li><a href="./registration.html" class="btn-register-nav">Register Now</a></li>
     </ul>
     <div class="hamburger" id="hamburger" aria-label="Toggle menu">
       <span></span><span></span><span></span>
     </div>
   </div>
   <div class="mobile-nav" id="mobile-nav">
-    <a href="#home" onclick="closeMobileNav()">Home</a>
     <a href="#about" onclick="closeMobileNav()">About</a>
     <a href="#timeline" onclick="closeMobileNav()">Timeline</a>
     <a href="#team" onclick="closeMobileNav()">Our Team</a>
@@ -44,7 +43,7 @@
     <a href="#judges" onclick="closeMobileNav()">Judges</a>
     <a href="#faq" onclick="closeMobileNav()">FAQ</a>
     <a href="#contact" onclick="closeMobileNav()">Contact</a>
-    <a href="#register-section" class="btn-register-nav" onclick="closeMobileNav()">Register Now</a>
+    <a href="./registration.html" class="btn-register-nav" onclick="closeMobileNav()">Register Now</a>
   </div>
 </nav>
 
@@ -59,21 +58,48 @@
     <h1 class="hero-title">Mrs. Uttar Pradesh<br/><em>Queen of Uttar Pradesh</em></h1>
     <p class="hero-subtitle">The grandest beauty pageant for married women of Uttar Pradesh — celebrating elegance, talent, and the spirit of womanhood.</p>
     <div class="hero-ctas">
-      <a href="#register-section" class="btn-primary">✦ Register Now</a>
+      <a href="./registration.html" class="btn-primary">✦ Register Now</a>
       <a href="#about" class="btn-outline">Learn More</a>
     </div>
   </div>
-  <div class="hero-stats">
+  <!-- <div class="hero-stats">
     <div class="stat-item"><div class="stat-num">1000+</div><div class="stat-label">Contestants</div></div>
     <div class="stat-item"><div class="stat-num">7+</div><div class="stat-label">Years Legacy</div></div>
     <div class="stat-item"><div class="stat-num">75</div><div class="stat-label">Districts</div></div>
     <div class="stat-item"><div class="stat-num">50+</div><div class="stat-label">Expert Judges</div></div>
-  </div>
+  </div> -->
   <div class="hero-scroll">
     <span>Scroll</span>
     <div class="hero-scroll-line"></div>
   </div>
 </section>
+<!-- ============================================================
+     STats
+============================================================ -->
+
+<section class="experience">
+    <div class="exp-inner">
+      <div class="exp-item reveal">
+        <div class="exp-num">1000<sup>+</sup></div>
+        <div class="exp-label">Contestants</div>
+      </div>
+      <div class="exp-divider"></div>
+      <div class="exp-item reveal">
+        <div class="exp-num">7<sup>+</sup></div>
+        <div class="exp-label">Years Legacy</div>
+      </div>
+      <div class="exp-divider"></div>
+      <div class="exp-item reveal">
+        <div class="exp-num">75</div>
+        <div class="exp-label">Districts</div>
+      </div>
+      <div class="exp-divider"></div>
+      <div class="exp-item reveal">
+        <div class="exp-num">50<sup>+</sup></div>
+        <div class="exp-label">Expert Judges</div>
+      </div>
+    </div>
+  </section>
 
 <!-- ============================================================
      ABOUT
@@ -477,7 +503,7 @@
     <div class="contact-grid" style="text-align:left;">
       <div class="contact-info reveal">
         <div class="contact-info-item">
-          <div class="contact-icon">📧</div>
+          <div class="contact-icon"><i class="fa-solid fa-envelope" style="color: var(--gold);"></i></div>
           <div>
             <div class="contact-info-label">Email Us</div>
             <div class="contact-info-val">
@@ -487,14 +513,14 @@
           </div>
         </div>
         <div class="contact-info-item">
-          <div class="contact-icon">📍</div>
+          <div class="contact-icon"><i class="fa-solid fa-location-dot" style="color: var(--gold);"></i></div>
           <div>
             <div class="contact-info-label">Visit Us</div>
             <div class="contact-info-val">133/742A, M-Block Kidwai Nagar,<br/>T.P. Nagar, Kanpur – 208023, UP</div>
           </div>
         </div>
         <div class="contact-info-item">
-          <div class="contact-icon">📞</div>
+          <div class="contact-icon"><i class="fa-solid fa-phone" style="color: var(--gold)"></i></div>
           <div>
             <div class="contact-info-label">Call Us</div>
             <div class="contact-info-val">
@@ -504,10 +530,10 @@
           </div>
         </div>
         <div class="social-links">
-          <a href="https://www.facebook.com/Mrs.UttarPradesh/" target="_blank" rel="noopener" class="social-link" title="Facebook">f</a>
-          <a href="https://instagram.com/mrs.uttarpradesh" target="_blank" rel="noopener" class="social-link" title="Instagram">&#9752;</a>
-          <a href="https://www.youtube.com/channel/UC7kEi-Mtfv7WIYrp9QKyfww" target="_blank" rel="noopener" class="social-link" title="YouTube">&#9654;</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSe8EOY7uIQ4xEP_RizKQ-WhtR0_yfAJnvoL0ec-Q_vcSxEDlA/viewform" target="_blank" rel="noopener" class="social-link" title="Register">✦</a>
+          <a href="https://www.facebook.com/Mrs.UttarPradesh/" target="_blank" rel="noopener" class="social-link" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com/mrs.uttarpradesh" target="_blank" rel="noopener" class="social-link" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/channel/UC7kEi-Mtfv7WIYrp9QKyfww" target="_blank" rel="noopener" class="social-link" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSe8EOY7uIQ4xEP_RizKQ-WhtR0_yfAJnvoL0ec-Q_vcSxEDlA/viewform" target="_blank" rel="noopener" class="social-link" title="Register">✦</a> -->
         </div>
       </div>
       <div class="contact-form reveal">
@@ -547,14 +573,13 @@
         <img src="https://madhukamalmotionpictures.com/assets/images/logo/logo.png" alt="Madhukamal Motion Pictures" loading="lazy" />
         <p>Madhukamal Motion Pictures is a leading Bollywood production house based in Kanpur, Uttar Pradesh. We are committed to celebrating women's beauty, talent, and grace through premier pageantry experiences.</p>
         <div class="footer-social">
-          <a href="https://www.facebook.com/Mrs.UttarPradesh/" target="_blank" rel="noopener" title="Facebook">f</a>
-          <a href="https://instagram.com/mrs.uttarpradesh" target="_blank" rel="noopener" title="Instagram">✿</a>
-          <a href="https://www.youtube.com/channel/UC7kEi-Mtfv7WIYrp9QKyfww" target="_blank" rel="noopener" title="YouTube">▶</a>
+          <a href="https://www.facebook.com/Mrs.UttarPradesh/" target="_blank" rel="noopener" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com/mrs.uttarpradesh" target="_blank" rel="noopener" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/channel/UC7kEi-Mtfv7WIYrp9QKyfww" target="_blank" rel="noopener" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
         </div>
       </div>
       <div class="footer-col">
         <h4>Navigation</h4>
-        <a href="#home">Home</a>
         <a href="#about">About Us</a>
         <a href="#timeline">Event Timeline</a>
         <a href="#team">Our Team</a>
