@@ -1274,7 +1274,7 @@
       .reg-row { grid-template-columns: 1fr; }
       .form-row { grid-template-columns: 1fr; }
       /* .hero-stats { position: relative; } */
-      #home { min-height: calc(120vh - 80px); }
+      #home { min-height: calc(100vh - 80px); }
       .timeline-line::before { left: 20px; }
       .tl-item, .tl-item:nth-child(odd) { flex-direction: column; padding-left: 3rem; }
       .tl-dot { left: 20px; }
