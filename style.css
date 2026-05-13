@@ -1342,7 +1342,7 @@
       background: linear-gradient(to bottom, transparent, rgba(201,168,76,0.3), transparent);
       align-self: center;
     }
-@media (max-width: 480px) .exp-divider{display: none}
+@media (max-width: 480px){.exp-divider {display: none}} 
 
     .exp-item {
       text-align: center;
