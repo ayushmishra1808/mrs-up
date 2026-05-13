@@ -233,7 +233,7 @@
     .hero-content {
       position: relative;
       z-index: 2;
-      max-width: 780px;
+      max-width: 880px;
       padding: 0 1.5rem;
       animation: fadeUp .9s ease both;
     }
@@ -603,7 +603,7 @@
       gap: .75rem;
       margin-top: 3rem;
     }
-    .gallery-grid .g-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+    .gallery-grid .g-item:nth-child(1), .gallery-grid .g-item:nth-child(8) { grid-column: span 2; grid-row: span 2; }
     .gallery-grid .g-item:nth-child(5) { grid-column: span 1; }
     .g-item {
       overflow: hidden;
@@ -660,7 +660,7 @@
       transform: scale(1.05);
       box-shadow: 0 10px 35px rgba(201,168,76,.3);
     }
-    .judge-img-ring img { width: 100%; height: 100%; object-fit: cover; }
+    .judge-img-ring img { width: 100%; height:100%; object-fit: cover; object-position: center top;}
     .judge-name {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.2rem;
@@ -756,7 +756,9 @@
     /* ============================================================
        BRANDS
     ============================================================ */
-    #brands { background: var(--white); }
+    #brands { background: var(--ink); }
+    #brands .section-title {color: var(--white);}
+    #brands .section-title span {color: var(--gold-light);}
     .brands-track-wrapper {
       overflow: hidden;
       mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
@@ -765,22 +767,22 @@
     }
     .brands-track {
       display: flex;
-      gap: 3rem;
+      gap: 1rem;
       align-items: center;
-      animation: marquee 25s linear infinite;
+      animation: marquee 50s linear infinite;
       width: max-content;
     }
     .brands-track:hover { animation-play-state: paused; }
     @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     .brand-logo {
       flex-shrink: 0;
-      height: 100px;
+      height: 200px;
       object-fit: cover;
-      filter: grayscale(100%) opacity(.55);
+      /* filter: grayscale(100%) opacity(.55); */
       transition: filter var(--transition), transform var(--transition);
     }
     .brand-logo:hover {
-      filter: grayscale(0%) opacity(1);
+      /* filter: grayscale(0%) opacity(1); */
       transform: scale(1.1);
     }
 
@@ -1372,3 +1374,106 @@
       color: var(--white);
       margin-top: 0.5rem;
     }
+
+/* ── Brand block above the title ── */
+.hero-brand-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .25rem;
+  margin-bottom: 1.4rem;
+  animation: fadeUp .9s ease .1s both;
+}
+.hero-brand-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.3rem, 3.2vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  line-height: 1.1;
+}
+.hero-presents {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: clamp(.7rem, 1.5vw, .9rem);
+  font-weight: 400;
+  letter-spacing: .55em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.6);
+}
+
+/* ── Queen sub-line ── */
+.hero-queen {
+  display: block;
+  font-family: 'Josefin Sans', sans-serif;
+  font-style: normal;
+  font-size: clamp(.75rem, 1.6vw, 1rem);
+  font-weight: 400;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: .5rem;
+  opacity: .9;
+}
+
+/* Hero title overrides */
+.hero-title { text-transform: uppercase; letter-spacing: .04em; }
+.hero-title em { font-style: normal; color: var(--white); }
+
+/* ============================================================
+   HERO — Brand block, Presents, Title & Queen line overrides
+   (applied on top of existing rules)
+============================================================ */
+.hero-badge { display: none !important; }
+
+.hero-brand-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .3rem;
+  margin-bottom: 1.4rem;
+  animation: fadeUp .9s ease .1s both;
+}
+.hero-brand-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.4rem, 3.2vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: capitalize;
+  color: var(--gold-light);
+  line-height: 1.1;
+}
+.hero-presents {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.0rem, 1.4vw, 1.5rem);
+  font-weight: 400;
+  letter-spacing: .55em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.6);
+}
+
+/* Mrs. UP title — white caps */
+.hero-title {
+  text-transform: uppercase !important;
+  letter-spacing: .05em !important;
+  color: var(--white) !important;
+}
+.hero-title em {
+  font-style: normal !important;
+  color: var(--white) !important;
+}
+
+/* Queen of UP — small single line in gold */
+.hero-queen {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size:clamp(1.4rem,2vw, 2.0rem) !important;
+  font-weight: 400;
+  letter-spacing: .10em;
+  text-transform: capitalize;
+  color: var(--gold) !important;
+  margin-top: .6rem;
+  opacity: .92;
+  line-height: 1.5;
+}
